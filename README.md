@@ -14,6 +14,9 @@ Tracks AI subscription allowances, reset times, prepaid API balances (DeepSeek, 
 **Magpie** · *Self-hosted Web / PWA — Python, SQLite, JavaScript*  
 My notes, web clippings, and reading list in one place. Runs on Python's standard library, SQLite, and vanilla JavaScript with no build step, plus an MCP server so coding agents can search and pull from my notes while I write.
 
+**Folio** · *macOS & Chrome — Rust, Tauri, TypeScript, SQLite*  
+A local-first research library, Chrome web clipper, and stdio MCP server. Captures Wikipedia and web pages (including logged-in or paywalled ones) into a local SQLite library with deduplicated offline images, full-text search, passage highlights, linked notes, and Markdown folder export. Local AI agents can read and annotate the library over MCP without touching the saved source text.
+
 **Funnel** · *macOS — Swift*  
 A local batch file converter for photos, video, audio, PDFs, Markdown, and Office documents. Drop files in, pick a format, convert. Everything stays on the Mac.
 
